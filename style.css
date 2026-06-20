@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+    width:430px;
+    background:rgba(255,255,255,.95);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.instruction{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.buttons button{
+    width:110px;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:#ff6b6b;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.buttons button:hover{
+    transform:scale(1.08);
+    background:#ff4757;
+}
+
+.result-box{
+    background:#f7f7f7;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+#result{
+    margin-bottom:10px;
+    animation:fade .4s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.scoreboard{
+    display:flex;
+    justify-content:space-around;
+    margin:20px 0;
+}
+
+.score-card{
+    background:#007bff;
+    color:white;
+    padding:15px;
+    width:120px;
+    border-radius:12px;
+}
+
+.score-card span{
+    font-size:28px;
+    font-weight:bold;
+}
+
+#reset{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#2ed573;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#reset:hover{
+    background:#20bf6b;
+    transform:scale(1.05);
+}
+
+.developer{
+    margin-top:25px;
+    padding-top:15px;
+    border-top:1px solid #ccc;
+}
+
+.developer p{
+    color:#555;
+    margin:5px 0;
+}
+
+.developer h3{
+    color:#007bff;
+    margin:5px 0;
+}
